@@ -1,6 +1,18 @@
 {
- "count": 16,
+ "count": 17,
  "reviews": [
+  {
+   "id": "wall:1b49375d-f065-4c77-95d9-453f66c5a4fd",
+   "source": "wall",
+   "date": "2026-12-05",
+   "name": "Zuzi",
+   "role": null,
+   "avatar": null,
+   "rating": 5,
+   "title": null,
+   "text": "The app is amazing! It is your all in one content creation tool. From coming up with your strategy all the way to filming your video. I had my onboarding call with Mo and he did a great job! He answered all my questions honestly, professionally and patiently. I would definitely recommend you to try poppy if you want to level up your content creation game!",
+   "url": null
+  },
   {
    "id": "tp:6adab1123a1711e3f4b009bf",
    "source": "trustpilot",
@@ -199,5 +211,5 @@
    "url": "https://appsumo.com/products/poppy-ai-v1-2/reviews/a-game-changer-tool-and-even-better-onbo-386658/"
   }
  ],
- "updated": "2026-12-04T14:56:27+00:00"
+ "updated": "2026-12-05T18:04:15+00:00"
 }
